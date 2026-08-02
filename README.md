@@ -152,26 +152,6 @@ Learning
 
 ---
 
-# 🔥 GitHub Streak
-
-<p align="center">
-
-<img src="https://streak-stats.demolab.com?user=EsakkiDurai5602&theme=tokyonight"/>
-
-</p>
-
----
-
-# 📊 Contribution Graph
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=EsakkiDurai5602&theme=tokyo-night"/>
-
-</p>
-
----
-
 # 🧩 LeetCode
 
 <p align="center">
@@ -193,6 +173,28 @@ Learning
 💡 Strong Problem Solving
 
 🚀 Preparing for Software Engineering Interviews
+
+
+---
+
+# 🔥 GitHub Streak
+
+<p align="center">
+
+<img src="https://streak-stats.demolab.com?user=EsakkiDurai5602&theme=tokyonight"/>
+
+</p>
+
+---
+
+# 📊 Contribution Graph
+
+<p align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=EsakkiDurai5602&theme=tokyo-night"/>
+
+</p>
+
 
 ---
 
