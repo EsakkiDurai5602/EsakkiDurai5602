@@ -1,60 +1,51 @@
 <div align="center">
 
-# Hi, I'm Esakki Durai
+# 💻 Hi, I'm Esakki Durai
 
 ### Java Full Stack Developer • MERN Stack Developer • Problem Solver
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=25&pause=1000&color=58A6FF&center=true&vCenter=true&width=750&lines=Java+Full+Stack+Developer;Spring+Boot+Developer;MERN+Stack+Developer;Backend+Developer;LeetCode+Problem+Solver;Always+Learning+New+Technologies" />
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&pause=1000&center=true&vCenter=true&width=750&lines=Java+Full+Stack+Developer;Spring+Boot+Developer;MERN+Stack+Developer;Backend+Developer;LeetCode+Enthusiast;Always+Learning+New+Technologies"/>
 
 <br>
 
-<img src="https://komarev.com/ghpvc/?username=EsakkiDurai5602&style=for-the-badge&color=blue"/>
+<img src="https://komarev.com/ghpvc/?username=EsakkiDurai5602&style=for-the-badge"/>
 
 </div>
 
 ---
 
-# <img src="https://cdn.simpleicons.org/aboutdotme" width="22"/> About Me
+# <img src="https://img.shields.io/badge/About_Me-0A66C2?style=flat-square&logo=aboutdotme&logoColor=white"/> About Me
 
 - Java Full Stack Developer
 - MERN Stack Developer
 - Passionate about Backend Development
-- Building scalable Full Stack Applications
 - Solving Data Structures & Algorithms on LeetCode
-- Interested in System Design & Cloud Computing
-- Currently learning Spring Security, Microservices, Docker & AWS
+- Building Real-World Full Stack Applications
+- Currently learning Spring Security, Microservices, Docker, AWS & Cloud Computing
 
 ---
 
-# <img src="https://cdn.simpleicons.org/code" width="22"/> Programming Languages
+# <img src="https://img.shields.io/badge/Tech_Stack-239120?style=flat-square&logo=codefactor&logoColor=white"/> Tech Stack
+
+## Programming Languages
 
 <p>
-
 <img src="https://skillicons.dev/icons?i=java,js,python,c"/>
-
 </p>
 
----
-
-# <img src="https://cdn.simpleicons.org/react" width="22"/> Frontend
+## Frontend
 
 <p>
-
 <img src="https://skillicons.dev/icons?i=html,css,react,vite,tailwind,bootstrap"/>
-
 </p>
 
----
-
-# <img src="https://cdn.simpleicons.org/spring" width="22"/> Backend
+## Backend
 
 <p>
-
 <img src="https://skillicons.dev/icons?i=spring,nodejs,express"/>
-
 </p>
 
-### Backend Technologies
+**Backend Technologies**
 
 - Spring Boot
 - Spring Security
@@ -62,52 +53,40 @@
 - Hibernate
 - REST APIs
 - JWT Authentication
-- Bcrypt
 - Maven
 
 ---
 
-# <img src="https://cdn.simpleicons.org/mongodb" width="22"/> MERN Stack
+## MERN Stack
 
 <p>
-
 <img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs"/>
-
 </p>
 
-### MERN Technologies
+**Libraries & Tools**
 
-- React Router DOM
 - Axios
-- Multer
+- React Router DOM
 - Context API
-- JWT Authentication
+- Multer
+- JWT
 - Bcrypt
 - LocalStorage
-- REST APIs
 
 ---
 
-# <img src="https://cdn.simpleicons.org/postgresql" width="22"/> Databases
+## Databases
 
 <p>
-
 <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb"/>
-
 </p>
 
-- MySQL
-- PostgreSQL
-- MongoDB
-
 ---
 
-# <img src="https://cdn.simpleicons.org/docker" width="22"/> Cloud & DevOps
+## Cloud & DevOps
 
 <p>
-
 <img src="https://skillicons.dev/icons?i=aws,docker,git,github"/>
-
 </p>
 
 Currently Learning
@@ -118,69 +97,55 @@ Currently Learning
 
 ---
 
-# <img src="https://cdn.simpleicons.org/visualstudiocode" width="22"/> Development Tools
+## Development Tools
 
 <p>
-
 <img src="https://skillicons.dev/icons?i=vscode,idea,eclipse,postman,git,github"/>
-
 </p>
 
 ---
 
-# <img src="https://cdn.simpleicons.org/github" width="22"/> GitHub Profile Summary
+# <img src="https://img.shields.io/badge/GitHub_Profile-181717?style=flat-square&logo=github&logoColor=white"/> GitHub Profile Summary
 
 <p align="center">
-
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=EsakkiDurai5602&theme=tokyonight"/>
-
 </p>
 
 <p align="center">
-
 <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=EsakkiDurai5602&theme=tokyonight"/>
-
 <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=EsakkiDurai5602&theme=tokyonight"/>
-
 </p>
 
 <p align="center">
-
 <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=EsakkiDurai5602&theme=tokyonight"/>
-
 <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=EsakkiDurai5602&theme=tokyonight&utcOffset=5.5"/>
-
 </p>
 
 ---
 
-# <img src="https://cdn.simpleicons.org/git" width="22"/> GitHub Streak
+# <img src="https://img.shields.io/badge/GitHub_Streak-F05032?style=flat-square&logo=git&logoColor=white"/> GitHub Streak
 
 <p align="center">
-
 <img src="https://streak-stats.demolab.com?user=EsakkiDurai5602&theme=tokyonight"/>
-
 </p>
 
 ---
 
-# <img src="https://cdn.simpleicons.org/github" width="22"/> Contribution Graph
+# <img src="https://img.shields.io/badge/Contribution_Graph-181717?style=flat-square&logo=github&logoColor=white"/> Contribution Graph
 
 <p align="center">
-
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=EsakkiDurai5602&theme=tokyo-night"/>
-
 </p>
 
 ---
 
-# <img src="https://cdn.simpleicons.org/leetcode" width="22"/> LeetCode
+# <img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=white"/> LeetCode
 
 <p align="center">
 
-<a href="https://leetcode.com/YOUR_LEETCODE_USERNAME/">
+<a href="https://leetcode.com/esakki_durai_/">
 
-<img src="https://leetcard.jacoblin.cool/YOUR_LEETCODE_USERNAME?theme=dark&font=baloo&ext=contest"/>
+<img src="https://leetcard.jacoblin.cool/esakki_durai_?theme=dark&font=baloo&ext=contest"/>
 
 </a>
 
@@ -190,14 +155,14 @@ Currently Learning
 
 - 200+ Problems Solved
 - Daily DSA Practice
-- Strong Problem Solving
-- Interview Preparation
+- Strong Problem Solving Skills
+- Preparing for Software Engineering Interviews
 
 ---
 
-# <img src="https://cdn.simpleicons.org/github" width="22"/> Featured Projects
+# <img src="https://img.shields.io/badge/Featured_Projects-24292F?style=flat-square&logo=github&logoColor=white"/> Featured Projects
 
-## Internet Banking System
+## 🏦 Internet Banking System
 
 **Tech Stack**
 
@@ -212,7 +177,7 @@ Spring Boot • React.js • Spring Security • JWT • MySQL
 
 ---
 
-## EdKart E-Commerce
+## 🛒 EdKart E-Commerce
 
 **Tech Stack**
 
@@ -220,14 +185,14 @@ Spring Boot • React.js • MySQL
 
 **Features**
 
-- Authentication
-- Shopping Cart
 - Product Management
+- Shopping Cart
+- Authentication
 - Reviews & Orders
 
 ---
 
-## Smart Campus Complaint Management System
+## 🎓 Smart Campus Complaint Management System
 
 **Tech Stack**
 
@@ -242,7 +207,7 @@ React.js • Node.js • Express.js • MongoDB
 
 ---
 
-## Portfolio Generator
+## 📄 Portfolio Generator
 
 **Tech Stack**
 
@@ -257,7 +222,7 @@ MongoDB • Express.js • React.js • Node.js
 
 ---
 
-# <img src="https://cdn.simpleicons.org/openjdk" width="22"/> Currently Learning
+# <img src="https://img.shields.io/badge/Currently_Learning-0078D4?style=flat-square&logo=bookstack&logoColor=white"/> Currently Learning
 
 - Spring Boot Advanced
 - Spring Security
@@ -270,7 +235,7 @@ MongoDB • Express.js • React.js • Node.js
 
 ---
 
-# <img src="https://cdn.simpleicons.org/linkedin" width="22"/> Connect With Me
+# <img src="https://img.shields.io/badge/Connect_With_Me-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/> Connect With Me
 
 <p align="center">
 
@@ -292,8 +257,8 @@ MongoDB • Express.js • React.js • Node.js
 
 <div align="center">
 
-### "Code • Learn • Build • Repeat"
+### Code • Learn • Build • Repeat
 
-Thanks for visiting my profile.
+Thanks for visiting my profile!
 
 </div>
