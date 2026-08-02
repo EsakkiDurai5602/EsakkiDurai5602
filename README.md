@@ -107,18 +107,10 @@ Currently Learning
 
 # <img src="https://img.shields.io/badge/GitHub_Profile-181717?style=flat-square&logo=github&logoColor=white"/> GitHub Profile Summary
 
-<p align="center">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=EsakkiDurai5602&theme=tokyonight"/>
-</p>
+# <img src="https://img.shields.io/badge/GitHub_Profile-181717?style=flat-square&logo=github&logoColor=white"/> GitHub Profile
 
 <p align="center">
-<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=EsakkiDurai5602&theme=tokyonight"/>
-<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=EsakkiDurai5602&theme=tokyonight"/>
-</p>
-
-<p align="center">
-<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=EsakkiDurai5602&theme=tokyonight"/>
-<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=EsakkiDurai5602&theme=tokyonight&utcOffset=5.5"/>
+<img src="https://github-profile-trophy.vercel.app/?username=EsakkiDurai5602&theme=tokyonight&row=2&column=4&margin-w=15&margin-h=15"/>
 </p>
 
 ---
