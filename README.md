@@ -105,16 +105,6 @@ Currently Learning
 
 ---
 
-# <img src="https://img.shields.io/badge/GitHub_Profile-181717?style=flat-square&logo=github&logoColor=white"/> GitHub Profile Summary
-
-# <img src="https://img.shields.io/badge/GitHub_Profile-181717?style=flat-square&logo=github&logoColor=white"/> GitHub Profile
-
-<p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=EsakkiDurai5602&theme=tokyonight&row=2&column=4&margin-w=15&margin-h=15"/>
-</p>
-
----
-
 # <img src="https://img.shields.io/badge/GitHub_Streak-F05032?style=flat-square&logo=git&logoColor=white"/> GitHub Streak
 
 <p align="center">
