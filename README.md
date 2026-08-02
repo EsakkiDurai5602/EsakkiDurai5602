@@ -30,7 +30,7 @@
 ## Programming Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=java,js,python,c"/>
+  <img src="https://skillicons.dev/icons?i=java,cpp,python,js,c" />
 </p>
 
 ## Frontend
