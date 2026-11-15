@@ -135,7 +135,7 @@ Currently Learning
 
 ### LeetCode Highlights
 
-- 200+ Problems Solved
+- 350+ Problems Solved
 - Daily DSA Practice
 - Strong Problem Solving Skills
 - Preparing for Software Engineering Interviews
