@@ -6,22 +6,18 @@
 
 **Java | Spring Boot | AWS | Cloud Computing | AI Integration**
 
-Building scalable software, engineering backend systems, and exploring intelligent applications.
+Building scalable applications and intelligent software solutions.
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=2196F3&center=true&vCenter=true&width=750&lines=Java+Backend+Developer;Spring+Boot+Developer;Cloud+%26+DevOps+Enthusiast;Full+Stack+Application+Developer;AI+Integration+%7C+RAG+%7C+MCP;400%2B+LeetCode+Problems+Solved" alt="Typing introduction"/>
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/EsakkiDurai5602)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/esakki-durai-s)
+[![Portfolio](https://img.shields.io/badge/Portfolio-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://esakkidurai5602.github.io/My_Portfolio/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/esakki_durai/)
 
-<br/><br/>
+<br/>
 
-<a href="https://github.com/EsakkiDurai5602"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-<a href="https://www.linkedin.com/in/esakki-durai-s"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://esakkidurai5602.github.io/My_Portfolio/"><img src="https://img.shields.io/badge/Portfolio-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
-<a href="https://leetcode.com/u/esakki_durai/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=EsakkiDurai5602&style=flat-square&color=blue" alt="Profile views"/>
+![Profile Views](https://komarev.com/ghpvc/?username=EsakkiDurai5602&style=flat-square&color=blue)
 
 </div>
 
@@ -32,13 +28,13 @@ Building scalable software, engineering backend systems, and exploring intellige
 I'm a BCA student and aspiring Software Engineer passionate about backend engineering, cloud computing, and intelligent application development.
 
 - Focused on **Java, Spring Boot, and Backend Development**.
-- Experienced in building full-stack applications using Java and MERN technologies.
-- Developing cloud-native applications using AWS services.
-- Exploring AI integration, RAG, LLMs, and Model Context Protocol (MCP).
+- Building full-stack applications using Java and modern frontend technologies.
+- Developing cloud-native applications using AWS.
+- Exploring Generative AI, RAG, LLMs, and Model Context Protocol (MCP).
 - Interested in Microservices, Distributed Systems, and System Design.
 - Solved **400+ Data Structures and Algorithms problems on LeetCode**.
 
-**My objective:** To design, develop, deploy, and scale secure, reliable, and intelligent software applications.
+**My goal:** To design, develop, deploy, and scale secure, reliable, and intelligent software applications.
 
 ---
 
@@ -46,33 +42,39 @@ I'm a BCA student and aspiring Software Engineer passionate about backend engine
 
 ### Programming Languages
 
-<p>
-  <img src="https://skillicons.dev/icons?i=java,cpp,python,js,c" height="42" alt="Java, C++, Python, JavaScript, C"/>
-</p>
-
-`Java 21` `C++` `Python` `JavaScript` `C`
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 
 ### Backend Development
 
-<p>
-  <img src="https://skillicons.dev/icons?i=spring,nodejs,express,maven" height="42" alt="Spring, Node.js, Express, Maven"/>
-</p>
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white)
+![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
 
+- Java 21
 - Spring Boot
 - Spring Security
 - Spring Data JPA
 - Hibernate
-- RESTful API Development
+- REST API Development
 - JWT Authentication
-- Role-Based Access Control
+- Role-Based Access Control (RBAC)
 - Maven
 - Node.js and Express.js
 
 ### Frontend Development
 
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,vite,tailwind" height="42" alt="HTML, CSS, JavaScript, React, Next.js, Vite, Tailwind CSS"/>
-</p>
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 
 - React.js
 - Next.js
@@ -85,9 +87,11 @@ I'm a BCA student and aspiring Software Engineer passionate about backend engine
 
 ### Databases
 
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,dynamodb,sqlite" height="42" alt="MySQL, PostgreSQL, MongoDB, DynamoDB, SQLite"/>
-</p>
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![DynamoDB](https://img.shields.io/badge/DynamoDB-4053D6?style=for-the-badge&logo=amazondynamodb&logoColor=white)
 
 - MySQL
 - PostgreSQL
@@ -96,11 +100,14 @@ I'm a BCA student and aspiring Software Engineer passionate about backend engine
 - SQLite
 - Database Design
 
-### Cloud, DevOps & Infrastructure
+### Cloud and DevOps
 
-<p>
-  <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,linux,git,github" height="42" alt="AWS, Docker, Kubernetes, Linux, Git, GitHub"/>
-</p>
+![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 - Amazon EC2
 - AWS Lambda
@@ -116,28 +123,27 @@ I'm a BCA student and aspiring Software Engineer passionate about backend engine
 - Linux
 - CI/CD Fundamentals
 
-### AI & Intelligent Application Development
+### AI and Intelligent Application Development
 
-<p>
-  <img src="https://img.shields.io/badge/Google_Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini"/>
-  <img src="https://img.shields.io/badge/RAG-7B61FF?style=flat-square" alt="RAG"/>
-  <img src="https://img.shields.io/badge/MCP-181717?style=flat-square" alt="MCP"/>
-  <img src="https://img.shields.io/badge/LLM_Integration-0A66C2?style=flat-square" alt="LLM Integration"/>
-</p>
+![Gemini](https://img.shields.io/badge/Google_Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-7B61FF?style=for-the-badge)
+![MCP](https://img.shields.io/badge/MCP-181717?style=for-the-badge)
+![LLM](https://img.shields.io/badge/LLM_Integration-0A66C2?style=for-the-badge)
 
 - Generative AI Integration
 - Gemini API
 - Large Language Models
-- Retrieval-Augmented Generation
-- Model Context Protocol
+- Retrieval-Augmented Generation (RAG)
+- Model Context Protocol (MCP)
 - AI Agents and Tool Integration
 - AI-Powered Application Development
 
 ### Development Tools
 
-<p>
-  <img src="https://skillicons.dev/icons?i=idea,vscode,eclipse,postman,git" height="42" alt="IntelliJ IDEA, VS Code, Eclipse, Postman, Git"/>
-</p>
+![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Eclipse](https://img.shields.io/badge/Eclipse-2C2255?style=for-the-badge&logo=eclipseide&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
 - IntelliJ IDEA
 - Visual Studio Code
@@ -149,14 +155,12 @@ I'm a BCA student and aspiring Software Engineer passionate about backend engine
 
 ## Featured Projects
 
-### 01. PlaceTrack – Cloud-Native Campus Placement Platform
+### 1. PlaceTrack – Cloud-Native Campus Placement Platform
 
-<p>
-  <img src="https://img.shields.io/badge/FLAGSHIP_PROJECT-0A66C2?style=flat-square" alt="Flagship Project"/>
-  <img src="https://img.shields.io/badge/AWS-Serverless-FF9900?style=flat-square" alt="AWS Serverless"/>
-</p>
+![AWS Serverless](https://img.shields.io/badge/AWS-Serverless-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
+![Full Stack](https://img.shields.io/badge/Full_Stack-Application-0A66C2?style=flat-square)
 
-A full-stack campus placement management platform connecting Students, Training & Placement Officers, and Recruiters through a unified system.
+A full-stack campus placement management platform connecting Students, Training and Placement Officers, and Recruiters through a unified system.
 
 **Technology Stack**
 
@@ -171,8 +175,9 @@ A full-stack campus placement management platform connecting Students, Training 
 - DynamoDB single-table architecture with secondary indexes.
 - Secure document uploads using Amazon S3.
 - Offline synchronization support in the mobile application.
-- Email notifications and Razorpay test integration.
-- Automated backend testing.
+- Email notifications using Amazon SES.
+- Razorpay test integration.
+- Backend automated testing.
 
 **Backend Testing:** 56 tests | 86.01% coverage (reported project metrics).
 
@@ -180,41 +185,42 @@ A full-stack campus placement management platform connecting Students, Training 
 
 ---
 
-### 02. EdKart – AI-Powered E-Commerce Platform
+### 2. EdKart – AI-Powered E-Commerce Platform
 
-<p>
-  <img src="https://img.shields.io/badge/AI_Assistant-EDZIA-4285F4?style=flat-square" alt="EDZIA"/>
-  <img src="https://img.shields.io/badge/Full_Stack-E--Commerce-181717?style=flat-square" alt="Full Stack E-Commerce"/>
-</p>
+![E-Commerce](https://img.shields.io/badge/Full_Stack-E--Commerce-181717?style=flat-square)
+![AI Assistant](https://img.shields.io/badge/AI_Assistant-EDZIA-4285F4?style=flat-square)
 
-A full-stack e-commerce application designed to deliver intelligent shopping experiences through an AI shopping assistant called **EDZIA**.
+A full-stack e-commerce application designed to provide intelligent shopping experiences through an AI shopping assistant called **EDZIA**.
 
 **Technology Stack**
 
 `Java` `Spring Boot` `React.js` `MySQL` `AWS` `Gemini API` `RAG` `MCP`
 
-**Key Features**
+**Key Features and Development Areas**
 
-- Customer, Seller, and Admin management.
+- Customer, Seller, and Admin workflows.
 - Product discovery and shopping cart.
-- Order and transaction management.
+- Order management.
 - Authentication and authorization.
-- Product management and shopping workflows.
+- Product and seller management.
 - EDZIA – AI-powered shopping assistant.
 - Gemini API integration.
 - RAG and MCP-based AI capabilities.
 
-**Project:** [GitHub Profile and Repositories](https://github.com/EsakkiDurai5602)
+**Project:** [GitHub Profile](https://github.com/EsakkiDurai5602)
 
 ---
 
-### 03. Internet Banking System
+### 3. Internet Banking System
+
+![Java](https://img.shields.io/badge/Java-Backend-ED8B00?style=flat-square)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square)
+
+A secure full-stack banking application built using Java technologies with integrated frontend and backend services.
 
 **Technology Stack**
 
 `Java` `Spring Boot` `React.js` `Spring Security` `Hibernate` `PostgreSQL` `JWT`
-
-A secure full-stack banking application.
 
 **Key Features**
 
@@ -228,17 +234,15 @@ A secure full-stack banking application.
 
 ---
 
-### 04. Smart Campus Complaint Management System
+### 4. Smart Campus Complaint Management System
 
-<p>
-  <img src="https://img.shields.io/badge/Achievement-Hackathon_Winner-success?style=flat-square" alt="Hackathon Winner"/>
-</p>
+![Hackathon Winner](https://img.shields.io/badge/Achievement-Hackathon_Winner-success?style=flat-square)
+
+A role-based complaint management platform designed to streamline campus issue reporting and resolution.
 
 **Technology Stack**
 
 `React.js` `Node.js` `Express.js` `MongoDB`
-
-A role-based complaint management platform designed to streamline campus issue reporting and resolution.
 
 **Key Features**
 
@@ -252,13 +256,15 @@ A role-based complaint management platform designed to streamline campus issue r
 
 ---
 
-### 05. Portfolio Generator
+### 5. Portfolio Generator
+
+![MERN Stack](https://img.shields.io/badge/MERN-Stack-47A248?style=flat-square)
+
+A MERN-based application for creating personalized portfolios and professional resumes.
 
 **Technology Stack**
 
 `MongoDB` `Express.js` `React.js` `Node.js`
-
-A MERN-based application for creating personalized portfolios and professional resumes.
 
 **Key Features**
 
@@ -274,11 +280,13 @@ A MERN-based application for creating personalized portfolios and professional r
 
 <div align="center">
 
-<a href="https://leetcode.com/u/esakki_durai/"><img src="https://img.shields.io/badge/LeetCode-400%2B_Problems_Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="400+ LeetCode Problems Solved"/></a>
+<a href="https://leetcode.com/esakki_durai/">
 
-<br/><br/>
+![400+ Problems Solved](https://img.shields.io/badge/400%2B-Problems_Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)
 
-<a href="https://leetcode.com/u/esakki_durai/"><b>Visit My LeetCode Profile</b></a>
+</a>
+
+**[Visit My LeetCode Profile](https://leetcode.com/esakki_durai/)**
 
 </div>
 
@@ -298,22 +306,19 @@ Understand → Analyze → Implement → Dry Run → Optimize.
 
 <div align="center">
 
-<a href="https://github.com/EsakkiDurai5602"><img height="180" src="https://github-readme-stats.vercel.app/api?username=EsakkiDurai5602&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics"/></a>
-<a href="https://github.com/EsakkiDurai5602"><img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EsakkiDurai5602&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/></a>
+<a href="https://github.com/EsakkiDurai5602">
 
-<br/><br/>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=EsakkiDurai5602&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)
 
-<img src="https://streak-stats.demolab.com?user=EsakkiDurai5602&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+</a>
 
-</div>
+<a href="https://github.com/EsakkiDurai5602">
 
----
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=EsakkiDurai5602&layout=compact&theme=tokyonight&hide_border=true)
 
-## Contribution Activity
+</a>
 
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=EsakkiDurai5602&theme=tokyo-night&hide_border=true" width="100%" alt="GitHub Contribution Activity"/>
+![GitHub Streak](https://streak-stats.demolab.com?user=EsakkiDurai5602&theme=tokyonight&hide_border=true)
 
 </div>
 
@@ -321,14 +326,14 @@ Understand → Analyze → Implement → Dry Run → Optimize.
 
 ## Currently Exploring
 
-| Area                | Focus                                     |
-| ------------------- | ----------------------------------------- |
+| Area | Focus |
+|---|---|
 | Backend Engineering | Advanced Java, Spring Boot, Microservices |
-| Cloud Computing     | AWS Architecture, Serverless Systems      |
-| DevOps              | Docker, Kubernetes, CI/CD                 |
-| System Design       | Distributed Systems, Scalability          |
-| AI Engineering      | RAG, MCP, AI Agents, LLM Integration      |
-| Problem Solving     | Advanced DSA, Algorithms                  |
+| Cloud Computing | AWS Architecture, Serverless Systems |
+| DevOps | Docker, Kubernetes, CI/CD |
+| System Design | Distributed Systems, Scalability |
+| AI Engineering | RAG, MCP, AI Agents, LLM Integration |
+| Problem Solving | Advanced DSA and Algorithms |
 
 ---
 
@@ -336,20 +341,19 @@ Understand → Analyze → Implement → Dry Run → Optimize.
 
 <div align="center">
 
-<a href="https://github.com/EsakkiDurai5602"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-<a href="https://www.linkedin.com/in/esakki-durai-s"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:esakkidurai5600@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://esakkidurai5602.github.io/My_Portfolio/"><img src="https://img.shields.io/badge/Portfolio-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/EsakkiDurai5602)
 
-<br/><br/>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/esakki-durai-s)
+
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:esakkidurai5600@gmail.com)
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://esakkidurai5602.github.io/My_Portfolio/)
+
+<br/>
 
 **Open to learning, collaborating, and building meaningful software.**
 
-</div>
-
 ---
-
-<div align="center">
 
 ### CODE. LEARN. BUILD. INNOVATE.
 
