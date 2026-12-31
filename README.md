@@ -283,7 +283,7 @@ A MERN-based application for creating personalized portfolios and professional r
 
 <br/>
 
-<a href="https://leetcode.com/u/esakki_durai/">
+<a href="https://leetcode.com/u/esakki_durai_/">
 
 <img src="https://leetcard.jacoblin.cool/esakki_durai?theme=dark&font=Baloo" alt="LeetCode Statistics"/>
 
