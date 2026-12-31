@@ -1,4 +1,4 @@
- <div align="center">
+&#x20;\<div align="center">
 
 # Hi, I'm Esakki Durai
 
@@ -6,28 +6,28 @@
 
 Building scalable applications. Exploring intelligent systems. Solving real-world engineering problems.
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&pause=1000&color=2196F3&center=true&vCenter=true&width=800&lines=Java+Backend+Developer;Spring+Boot+%26+REST+API+Development;Cloud-Native+Application+Development;AWS+%26+DevOps+Enthusiast;AI+Integration+%7C+RAG+%7C+MCP;Problem+Solving+%7C+Continuous+Learning" />
+\<img src="[https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&pause=1000&color=2196F3&center=true&vCenter=true&width=800&lines=Java+Backend+Developer;Spring+Boot+%26+REST+API+Development;Cloud-Native+Application+Development;AWS+%26+DevOps+Enthusiast;AI+Integration+%7C+RAG+%7C+MCP;Problem+Solving+%7C+Continuous+Learning](https://readme-typing-svg.demolab.com?font=Poppins\&weight=600\&size=22\&pause=1000\&color=2196F3\&center=true\&vCenter=true\&width=800\&lines=Java+Backend+Developer;Spring+Boot+%26+REST+API+Development;Cloud-Native+Application+Development;AWS+%26+DevOps+Enthusiast;AI+Integration+%7C+RAG+%7C+MCP;Problem+Solving+%7C+Continuous+Learning)" />
 
-<br/>
+\<br/>
 
-<img src="https://komarev.com/ghpvc/?username=EsakkiDurai5602&style=for-the-badge&color=blue" />
+\<img src="[https://komarev.com/ghpvc/?username=EsakkiDurai5602&style=for-the-badge&color=blue](https://komarev.com/ghpvc/?username=EsakkiDurai5602\&style=for-the-badge\&color=blue)" />
 
-<br/><br/>
+\<br/>\<br/>
 
-<a href="https://github.com/EsakkiDurai5602">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="https://www.linkedin.com/in/esakki-durai-s">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="https://esakkidurai5602.github.io/My_Portfolio/">
-<img src="https://img.shields.io/badge/Portfolio-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>
-<a href="https://leetcode.com/esakki_durai/">
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-</a>
+\<a href="[https://github.com/EsakkiDurai5602](https://github.com/EsakkiDurai5602)">
+\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
+\</a>
+\<a href="[https://www.linkedin.com/in/esakki-durai-s](https://www.linkedin.com/in/esakki-durai-s)">
+\<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
+\</a>
+\<a href="[https://esakkidurai5602.github.io/My_Portfolio/](https://esakkidurai5602.github.io/My_Portfolio/)">
+\<img src="[https://img.shields.io/badge/Portfolio-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-4285F4?style=for-the-badge\&logo=googlechrome\&logoColor=white)"/>
+\</a>
+\<a href="[https://leetcode.com/esakki_durai/](https://leetcode.com/esakki_durai/)">
+\<img src="[https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)"/>
+\</a>
 
-</div>
+\</div>
 
 ---
 
@@ -40,7 +40,7 @@ I'm a BCA student and aspiring Software Engineer passionate about backend engine
 - Building cloud-native applications using AWS services.
 - Exploring AI integration, RAG, LLMs, and Model Context Protocol (MCP).
 - Interested in Microservices, Distributed Systems, and System Design.
-- Actively solving Data Structures and Algorithms problems on LeetCode.
+- Solved **400+ Data Structures and Algorithms problems on LeetCode**.
 
 **My objective:** To design, develop, deploy, and scale secure, reliable, and intelligent software applications.
 
@@ -50,15 +50,15 @@ I'm a BCA student and aspiring Software Engineer passionate about backend engine
 
 ### Programming Languages
 
-<p>
-<img src="https://skillicons.dev/icons?i=java,cpp,python,js,c"/>
-</p>
+\<p>
+\<img src="[https://skillicons.dev/icons?i=java,cpp,python,js,c](https://skillicons.dev/icons?i=java,cpp,python,js,c)"/>
+\</p>
 
 ### Backend Development
 
-<p>
-<img src="https://skillicons.dev/icons?i=spring,nodejs,express"/>
-</p>
+\<p>
+\<img src="[https://skillicons.dev/icons?i=spring,nodejs,express](https://skillicons.dev/icons?i=spring,nodejs,express)"/>
+\</p>
 
 - Java 21
 - Spring Boot
@@ -72,9 +72,9 @@ I'm a BCA student and aspiring Software Engineer passionate about backend engine
 
 ### Frontend Development
 
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,vite,tailwind,bootstrap"/>
-</p>
+\<p>
+\<img src="[https://skillicons.dev/icons?i=html,css,js,react,nextjs,vite,tailwind,bootstrap](https://skillicons.dev/icons?i=html,css,js,react,nextjs,vite,tailwind,bootstrap)"/>
+\</p>
 
 - React.js
 - Next.js
@@ -87,9 +87,9 @@ I'm a BCA student and aspiring Software Engineer passionate about backend engine
 
 ### Databases
 
-<p>
-<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb"/>
-</p>
+\<p>
+\<img src="[https://skillicons.dev/icons?i=mysql,postgres,mongodb](https://skillicons.dev/icons?i=mysql,postgres,mongodb)"/>
+\</p>
 
 - MySQL
 - PostgreSQL
@@ -100,9 +100,9 @@ I'm a BCA student and aspiring Software Engineer passionate about backend engine
 
 ### Cloud, DevOps & Infrastructure
 
-<p>
-<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,linux,git,github"/>
-</p>
+\<p>
+\<img src="[https://skillicons.dev/icons?i=aws,docker,kubernetes,linux,git,github](https://skillicons.dev/icons?i=aws,docker,kubernetes,linux,git,github)"/>
+\</p>
 
 - Amazon Web Services (AWS)
 - AWS EC2, Lambda, API Gateway, S3
@@ -127,9 +127,9 @@ I'm a BCA student and aspiring Software Engineer passionate about backend engine
 
 ### Development Tools
 
-<p>
-<img src="https://skillicons.dev/icons?i=idea,vscode,eclipse,postman,git,github"/>
-</p>
+\<p>
+\<img src="[https://skillicons.dev/icons?i=idea,vscode,eclipse,postman,git,github](https://skillicons.dev/icons?i=idea,vscode,eclipse,postman,git,github)"/>
+\</p>
 
 - IntelliJ IDEA
 - Visual Studio Code
@@ -143,7 +143,7 @@ I'm a BCA student and aspiring Software Engineer passionate about backend engine
 
 ### 01. PlaceTrack – Cloud-Native Campus Placement Platform
 
-<sub>FLAGSHIP PROJECT | FULL STACK | AWS SERVERLESS</sub>
+\<sub>FLAGSHIP PROJECT | FULL STACK | AWS SERVERLESS\</sub>
 
 A full-stack campus placement management platform connecting Students, Training & Placement Officers, and Recruiters through a unified system.
 
@@ -171,7 +171,7 @@ A full-stack campus placement management platform connecting Students, Training 
 
 ### 02. EdKart – AI-Powered E-Commerce Platform
 
-<sub>FULL STACK | AI INTEGRATION | EDZIA</sub>
+\<sub>FULL STACK | AI INTEGRATION | EDZIA\</sub>
 
 A full-stack e-commerce application designed to deliver intelligent shopping experiences through an integrated AI shopping assistant called **EDZIA**.
 
@@ -196,7 +196,7 @@ A full-stack e-commerce application designed to deliver intelligent shopping exp
 
 ### 03. Internet Banking System
 
-<sub>JAVA | SPRING BOOT | FULL STACK</sub>
+\<sub>JAVA | SPRING BOOT | FULL STACK\</sub>
 
 A secure banking application built using Java technologies with integrated frontend and backend services.
 
@@ -218,7 +218,7 @@ A secure banking application built using Java technologies with integrated front
 
 ### 04. Smart Campus Complaint Management System
 
-<sub>HACKATHON PROJECT | MERN STACK</sub>
+\<sub>HACKATHON PROJECT | MERN STACK\</sub>
 
 A role-based complaint management platform designed to streamline campus issue reporting and resolution.
 
@@ -240,7 +240,7 @@ A role-based complaint management platform designed to streamline campus issue r
 
 ### 05. Portfolio Generator
 
-<sub>MERN STACK | WEB DEVELOPMENT</sub>
+\<sub>MERN STACK | WEB DEVELOPMENT\</sub>
 
 A web application for creating personalized portfolios and professional resumes.
 
@@ -260,19 +260,23 @@ A web application for creating personalized portfolios and professional resumes.
 
 ## LeetCode – Problem Solving
 
-<div align="center">
+\<div align="center">
 
-<a href="https://leetcode.com/esakki_durai/">
-<img src="https://leetcard.jacoblin.cool/esakki_durai?theme=dark&font=Baloo&ext=contest" />
-</a>
+\<a href="[https://leetcode.com/esakki_durai/](https://leetcode.com/esakki_durai/)">
+\<img src="[https://leetcard.jacoblin.cool/esakki_durai?theme=dark&font=Baloo&ext=contest](https://leetcard.jacoblin.cool/esakki_durai?theme=dark\&font=Baloo\&ext=contest)" />
+\</a>
 
-</div>
+\<br/>
 
-- 350+ problems solved (update as your count changes).
+\<img src="[https://img.shields.io/badge/400%2B-Problems%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/400%2B-Problems%20Solved-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)"/>
+
+\</div>
+
+- **400+ problems solved on LeetCode.**
 - Consistent Data Structures and Algorithms practice.
 - Focus on Arrays, Strings, Dynamic Programming, BFS, and DFS.
 - Practicing Medium and Hard-level problems.
-- Improving algorithmic thinking and coding efficiency.
+- Improving algorithmic thinking, coding efficiency, and optimization skills.
 
 **My problem-solving approach:**
 
@@ -282,75 +286,61 @@ Understand → Analyze → Implement → Dry Run → Optimize.
 
 ## GitHub Statistics
 
-<div align="center">
+\<div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=EsakkiDurai5602&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
+\<img height="180" src="[https://github-readme-stats.vercel.app/api?username=EsakkiDurai5602&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=EsakkiDurai5602\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)"/>
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EsakkiDurai5602&layout=compact&theme=tokyonight&hide_border=true"/>
+\<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=EsakkiDurai5602&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=EsakkiDurai5602\&layout=compact\&theme=tokyonight\&hide_border=true)"/>
 
-<br/><br/>
+\<br/>\<br/>
 
-<img src="https://streak-stats.demolab.com?user=EsakkiDurai5602&theme=tokyonight&hide_border=true"/>
+\<img src="[https://streak-stats.demolab.com?user=EsakkiDurai5602&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=EsakkiDurai5602\&theme=tokyonight\&hide_border=true)"/>
 
-</div>
+\</div>
 
 ---
 
 ## Contribution Activity
 
-<div align="center">
+\<div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=EsakkiDurai5602&theme=tokyo-night&hide_border=true"/>
+\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=EsakkiDurai5602&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=EsakkiDurai5602\&theme=tokyo-night\&hide_border=true)"/>
 
-</div>
+\</div>
 
 ---
 
 ## Currently Exploring
 
-| Area | Focus |
-|---|---|
+| Area                | Focus                                     |
+| ------------------- | ----------------------------------------- |
 | Backend Engineering | Advanced Java, Spring Boot, Microservices |
-| Cloud Computing | AWS Architecture, Serverless Systems |
-| DevOps | Docker, Kubernetes, CI/CD |
-| System Design | Distributed Systems, Scalability |
-| AI Engineering | RAG, MCP, AI Agents, LLM Integration |
-| Problem Solving | Advanced DSA, Algorithms |
+| Cloud Computing     | AWS Architecture, Serverless Systems      |
+| DevOps              | Docker, Kubernetes, CI/CD                 |
+| System Design       | Distributed Systems, Scalability          |
+| AI Engineering      | RAG, MCP, AI Agents, LLM Integration      |
+| Problem Solving     | Advanced DSA, Algorithms                  |
 
 ---
 
 ## Connect With Me
 
-<div align="center">
+\<div align="center">
 
-<a href="https://github.com/EsakkiDurai5602">
-<img src="https://skillicons.dev/icons?i=github" height="45"/>
-</a>
-&nbsp;&nbsp;
-<a href="https://www.linkedin.com/in/esakki-durai-s">
-<img src="https://skillicons.dev/icons?i=linkedin" height="45"/>
-</a>
-&nbsp;&nbsp;
-<a href="mailto:esakkidurai5600@gmail.com">
-<img src="https://skillicons.dev/icons?i=gmail" height="45"/>
-</a>
-&nbsp;&nbsp;
-<a href="https://esakkidurai5602.github.io/My_Portfolio/">
-<img src="https://skillicons.dev/icons?i=html" height="45"/>
-</a>
+\<a href="[https://github.com/EsakkiDurai5602](https://github.com/EsakkiDurai5602)"> \<img src="[https://skillicons.dev/icons?i=github](https://skillicons.dev/icons?i=github)" height="45"/> \</a> \&nbsp;\&nbsp; \<a href="[https://www.linkedin.com/in/esakki-durai-s](https://www.linkedin.com/in/esakki-durai-s)"> \<img src="[https://skillicons.dev/icons?i=linkedin](https://skillicons.dev/icons?i=linkedin)" height="45"/> \</a> \&nbsp;\&nbsp; \<a href="mailto\:esakkidurai5600\@gmail.com"> \<img src="[https://skillicons.dev/icons?i=gmail](https://skillicons.dev/icons?i=gmail)" height="45"/> \</a> \&nbsp;\&nbsp; \<a href="[https://esakkidurai5602.github.io/My_Portfolio/](https://esakkidurai5602.github.io/My_Portfolio/)"> \<img src="[https://skillicons.dev/icons?i=html](https://skillicons.dev/icons?i=html)" height="45"/> \</a>
 
-<br/><br/>
+\<br/>\<br/>
 
 **Open to learning, collaborating, and building meaningful software.**
 
-</div>
+\</div>
 
 ---
 
-<div align="center">
+\<div align="center">
 
 ### Code. Learn. Build. Innovate.
 
 *Building today. Engineering tomorrow.*
 
-</div>
+\</div>
