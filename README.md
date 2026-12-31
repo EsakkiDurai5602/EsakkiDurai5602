@@ -276,38 +276,27 @@ A MERN-based application for creating personalized portfolios and professional r
 
 ---
 
+---
+
 ## LeetCode Statistics
 
 <div align="center">
 
-### 400+ Problems Solved
+<a href="https://leetcode.com/u/esakki_durai/">
 
-[![LeetCode](https://img.shields.io/badge/400%2B_Problems_Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/esakki_durai/)
+<img src="https://leetcard.jacoblin.cool/esakki_durai?theme=dark&font=Baloo&ext=" alt="LeetCode Problem Solving Statistics"/>
 
-<br/>
+</a>
 
-### Problem-Solving Statistics
+<br/><br/>
 
-[![LeetCode Stats](https://leetcard.jacoblin.cool/esakki_durai?theme=dark&font=Baloo&cache=60)](https://leetcode.com/u/esakki_durai/)
+<a href="https://leetcode.com/u/esakki_durai/">
 
-<br/>
+![LeetCode Profile](https://img.shields.io/badge/Visit_My_LeetCode_Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)
 
-### Submission Activity
-
-![LeetCode Activity](https://leetcard.jacoblin.cool/esakki_durai?theme=dark&font=Baloo&ext=activity)
-
-<br/>
-
-### Contest Rating History
-
-![LeetCode Contest](https://leetcard.jacoblin.cool/esakki_durai?theme=dark&font=Baloo&ext=contest)
-
-<br/>
-
-[**Visit My LeetCode Profile**](https://leetcode.com/u/esakki_durai/)
+</a>
 
 </div>
-
 - 400+ problems solved.
 - Consistent Data Structures and Algorithms practice.
 - Focus on Arrays, Strings, Dynamic Programming, BFS, and DFS.
