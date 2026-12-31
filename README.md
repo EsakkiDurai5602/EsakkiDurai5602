@@ -1,3 +1,4 @@
+
 <div align="center">
 
 # Hi, I'm Esakki Durai
@@ -10,14 +11,22 @@ Building scalable applications, engineering backend systems, and exploring intel
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/EsakkiDurai5602)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/esakki-durai-s)
-[![Portfolio](https://img.shields.io/badge/Portfolio-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://esakkidurai5602.github.io/My_Portfolio/)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/esakki_durai/)
+<a href="https://github.com/EsakkiDurai5602">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+<a href="https://www.linkedin.com/in/esakki-durai-s">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="https://esakkidurai5602.github.io/My_Portfolio/">
+<img src="https://img.shields.io/badge/Portfolio-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+</a>
+<a href="https://leetcode.com/u/esakki_durai_/">
+<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
+</a>
 
-<br/>
+<br/><br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=EsakkiDurai5602&style=flat-square&color=blue)
+<img src="https://komarev.com/ghpvc/?username=EsakkiDurai5602&style=flat-square&color=blue" alt="Profile Views"/>
 
 </div>
 
@@ -279,19 +288,19 @@ A MERN-based application for creating personalized portfolios and professional r
 
 ### 400+ Problems Solved
 
-![LeetCode Problems Solved](https://img.shields.io/badge/Problems_Solved-400%2B-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)
+![Problems Solved](https://img.shields.io/badge/Problems_Solved-400%2B-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)
 
 <br/>
 
 <a href="https://leetcode.com/u/esakki_durai_/">
 
-<img src="https://leetcard.jacoblin.cool/esakki_durai?theme=dark&font=Baloo" alt="LeetCode Statistics"/>
+<img src="https://leetcard.jacoblin.cool/esakki_durai_?theme=dark&font=Baloo&cache=0" alt="LeetCode Statistics"/>
 
 </a>
 
 <br/>
 
-[**Visit My LeetCode Profile**](https://leetcode.com/u/esakki_durai/)
+[Visit My LeetCode Profile](https://leetcode.com/u/esakki_durai_/)
 
 </div>
 
@@ -315,31 +324,17 @@ Understand → Analyze → Implement → Dry Run → Optimize.
 
 ### GitHub Overview
 
-<a href="https://github.com/EsakkiDurai5602">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=EsakkiDurai5602&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics"/>
-
-</a>
-
-<a href="https://github.com/EsakkiDurai5602">
-
-<img width="49%" src="https://streak-stats.demolab.com?user=EsakkiDurai5602&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
-
-</a>
+<img src="./profile/github-stats.svg" width="90%" alt="GitHub Statistics"/>
 
 <br/><br/>
 
 ### Most Used Programming Languages
 
-<a href="https://github.com/EsakkiDurai5602">
-
-<img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EsakkiDurai5602&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Top Programming Languages"/>
-
-</a>
+<img src="./profile/top-languages.svg" width="90%" alt="Top Programming Languages"/>
 
 <br/><br/>
 
-[**Explore My GitHub Repositories**](https://github.com/EsakkiDurai5602?tab=repositories)
+[Explore My GitHub Repositories](https://github.com/EsakkiDurai5602?tab=repositories)
 
 </div>
 
