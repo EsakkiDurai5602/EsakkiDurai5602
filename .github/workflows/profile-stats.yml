@@ -1,0 +1,100 @@
+name: Update Profile Statistics
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-stats
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    name: Generate and commit GitHub statistics SVGs
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Prepare directories
+        run: mkdir -p profile tmp-stats
+
+      - name: Generate GitHub Stats card
+        uses: soulteary/github-readme-stats-action@v1
+        with:
+          card: stats
+          options: username=EsakkiDurai5602&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&rank_icon=github
+          path: tmp-stats/github-stats.svg
+          token: ${{ secrets.PROFILE_STATS_TOKEN || github.token }}
+
+      - name: Generate Top Languages card
+        uses: soulteary/github-readme-stats-action@v1
+        with:
+          card: top-langs
+          options: username=EsakkiDurai5602&layout=compact&langs_count=8&theme=tokyonight&hide_border=true
+          path: tmp-stats/top-languages.svg
+          token: ${{ secrets.PROFILE_STATS_TOKEN || github.token }}
+
+      - name: Validate generated SVGs and promote to profile/
+        shell: bash
+        run: |
+          set -euo pipefail
+          failed=0
+
+          validate_card() {
+            local src="$1"
+            local dst="$2"
+            local name="$3"
+
+            if [ ! -s "$src" ]; then
+              echo "::error::${name} was not generated or is empty (${src})."
+              failed=1
+              return
+            fi
+
+            if ! grep -iq "<svg" "$src"; then
+              echo "::error::${name} does not appear to be valid SVG (${src})."
+              failed=1
+              return
+            fi
+
+            if grep -iEq "Something went wrong|Could not resolve|Bad credentials|API rate limit|Please deploy your own instance|Missing required parameter|Error:|not whitelisted|blacklisted" "$src"; then
+              echo "::error::${name} returned an error SVG instead of statistics. Check token scopes or add the PROFILE_STATS_TOKEN repository secret (classic PAT with public_repo and read:user)."
+              failed=1
+              return
+            fi
+
+            mv "$src" "$dst"
+            echo "Validated and updated ${dst}"
+          }
+
+          validate_card "tmp-stats/github-stats.svg" "profile/github-stats.svg" "GitHub Stats card"
+          validate_card "tmp-stats/top-languages.svg" "profile/top-languages.svg" "Top Languages card"
+
+          if [ "$failed" -ne 0 ]; then
+            exit 1
+          fi
+
+      - name: Clean up temporary files
+        if: always()
+        run: rm -rf tmp-stats
+
+      - name: Commit and push updated statistics
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile/github-stats.svg profile/top-languages.svg
+          if git diff --cached --quiet; then
+            echo "No changes to profile statistics."
+            exit 0
+          fi
+          git commit -m "chore: update GitHub profile statistics"
+          git push
