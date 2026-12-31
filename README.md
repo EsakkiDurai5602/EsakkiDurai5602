@@ -213,9 +213,6 @@ A full-stack e-commerce application designed to provide intelligent shopping exp
 
 ### 3. Internet Banking System
 
-![Java](https://img.shields.io/badge/Java-Backend-ED8B00?style=flat-square)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square)
-
 A secure full-stack banking application built using Java technologies with integrated frontend and backend services.
 
 **Technology Stack**
@@ -276,32 +273,35 @@ A MERN-based application for creating personalized portfolios and professional r
 
 ---
 
----
-
 ## LeetCode Statistics
 
 <div align="center">
 
-<a href="https://leetcode.com/u/esakki_durai/">
+### 400+ Problems Solved
 
-<img src="https://leetcard.jacoblin.cool/esakki_durai?theme=dark&font=Baloo&ext=" alt="LeetCode Problem Solving Statistics"/>
+![LeetCode Problems Solved](https://img.shields.io/badge/Problems_Solved-400%2B-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)
 
-</a>
-
-<br/><br/>
+<br/>
 
 <a href="https://leetcode.com/u/esakki_durai/">
 
-![LeetCode Profile](https://img.shields.io/badge/Visit_My_LeetCode_Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)
+<img src="https://leetcard.jacoblin.cool/esakki_durai?theme=dark&font=Baloo" alt="LeetCode Statistics"/>
 
 </a>
+
+<br/>
+
+[**Visit My LeetCode Profile**](https://leetcode.com/u/esakki_durai/)
 
 </div>
-- 400+ problems solved.
-- Consistent Data Structures and Algorithms practice.
-- Focus on Arrays, Strings, Dynamic Programming, BFS, and DFS.
-- Practicing Medium and Hard-level problems.
-- Improving algorithmic thinking and coding efficiency.
+
+**Problem-solving focus:**
+
+- Arrays and Strings
+- Dynamic Programming
+- BFS and DFS
+- Medium and Hard-level problems
+- Algorithm optimization
 
 **Problem-solving approach:**
 
