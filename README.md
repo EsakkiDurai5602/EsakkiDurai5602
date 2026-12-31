@@ -1,19 +1,19 @@
 <div align="center">
 
-# Esakki Durai
+# Hi, I'm Esakki Durai
 
 ### Backend-Focused Full Stack Developer
 
 **Java | Spring Boot | AWS | Cloud Computing | AI Integration**
 
-Building scalable applications and intelligent software solutions.
+Building scalable applications, engineering backend systems, and exploring intelligent software solutions.
 
 <br/>
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/EsakkiDurai5602)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/esakki-durai-s)
 [![Portfolio](https://img.shields.io/badge/Portfolio-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://esakkidurai5602.github.io/My_Portfolio/)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/esakki_durai/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/esakki_durai/)
 
 <br/>
 
@@ -29,12 +29,12 @@ I'm a BCA student and aspiring Software Engineer passionate about backend engine
 
 - Focused on **Java, Spring Boot, and Backend Development**.
 - Building full-stack applications using Java and modern frontend technologies.
-- Developing cloud-native applications using AWS.
+- Developing cloud-native applications using AWS services.
 - Exploring Generative AI, RAG, LLMs, and Model Context Protocol (MCP).
 - Interested in Microservices, Distributed Systems, and System Design.
 - Solved **400+ Data Structures and Algorithms problems on LeetCode**.
 
-**My goal:** To design, develop, deploy, and scale secure, reliable, and intelligent software applications.
+**My objective:** To design, develop, deploy, and scale secure, reliable, and intelligent software applications.
 
 ---
 
@@ -63,7 +63,7 @@ I'm a BCA student and aspiring Software Engineer passionate about backend engine
 - Hibernate
 - REST API Development
 - JWT Authentication
-- Role-Based Access Control (RBAC)
+- Role-Based Access Control
 - Maven
 - Node.js and Express.js
 
@@ -157,8 +157,8 @@ I'm a BCA student and aspiring Software Engineer passionate about backend engine
 
 ### 1. PlaceTrack – Cloud-Native Campus Placement Platform
 
+![Flagship Project](https://img.shields.io/badge/FLAGSHIP_PROJECT-0A66C2?style=flat-square)
 ![AWS Serverless](https://img.shields.io/badge/AWS-Serverless-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
-![Full Stack](https://img.shields.io/badge/Full_Stack-Application-0A66C2?style=flat-square)
 
 A full-stack campus placement management platform connecting Students, Training and Placement Officers, and Recruiters through a unified system.
 
@@ -188,7 +188,7 @@ A full-stack campus placement management platform connecting Students, Training 
 ### 2. EdKart – AI-Powered E-Commerce Platform
 
 ![E-Commerce](https://img.shields.io/badge/Full_Stack-E--Commerce-181717?style=flat-square)
-![AI Assistant](https://img.shields.io/badge/AI_Assistant-EDZIA-4285F4?style=flat-square)
+![EDZIA](https://img.shields.io/badge/AI_Assistant-EDZIA-4285F4?style=flat-square)
 
 A full-stack e-commerce application designed to provide intelligent shopping experiences through an AI shopping assistant called **EDZIA**.
 
@@ -276,21 +276,39 @@ A MERN-based application for creating personalized portfolios and professional r
 
 ---
 
-## LeetCode – Problem Solving
+## LeetCode Statistics
 
 <div align="center">
 
-<a href="https://leetcode.com/esakki_durai/">
+### 400+ Problems Solved
 
-![400+ Problems Solved](https://img.shields.io/badge/400%2B-Problems_Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)
+[![LeetCode](https://img.shields.io/badge/400%2B_Problems_Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/esakki_durai/)
 
-</a>
+<br/>
 
-**[Visit My LeetCode Profile](https://leetcode.com/esakki_durai/)**
+### Problem-Solving Statistics
+
+[![LeetCode Stats](https://leetcard.jacoblin.cool/esakki_durai?theme=dark&font=Baloo&cache=60)](https://leetcode.com/u/esakki_durai/)
+
+<br/>
+
+### Submission Activity
+
+![LeetCode Activity](https://leetcard.jacoblin.cool/esakki_durai?theme=dark&font=Baloo&ext=activity)
+
+<br/>
+
+### Contest Rating History
+
+![LeetCode Contest](https://leetcard.jacoblin.cool/esakki_durai?theme=dark&font=Baloo&ext=contest)
+
+<br/>
+
+[**Visit My LeetCode Profile**](https://leetcode.com/u/esakki_durai/)
 
 </div>
 
-- **400+ problems solved.**
+- 400+ problems solved.
 - Consistent Data Structures and Algorithms practice.
 - Focus on Arrays, Strings, Dynamic Programming, BFS, and DFS.
 - Practicing Medium and Hard-level problems.
@@ -306,19 +324,33 @@ Understand → Analyze → Implement → Dry Run → Optimize.
 
 <div align="center">
 
+### GitHub Overview
+
 <a href="https://github.com/EsakkiDurai5602">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=EsakkiDurai5602&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=EsakkiDurai5602&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics"/>
 
 </a>
 
 <a href="https://github.com/EsakkiDurai5602">
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=EsakkiDurai5602&layout=compact&theme=tokyonight&hide_border=true)
+<img width="49%" src="https://streak-stats.demolab.com?user=EsakkiDurai5602&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 
 </a>
 
-![GitHub Streak](https://streak-stats.demolab.com?user=EsakkiDurai5602&theme=tokyonight&hide_border=true)
+<br/><br/>
+
+### Most Used Programming Languages
+
+<a href="https://github.com/EsakkiDurai5602">
+
+<img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EsakkiDurai5602&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Top Programming Languages"/>
+
+</a>
+
+<br/><br/>
+
+[**Explore My GitHub Repositories**](https://github.com/EsakkiDurai5602?tab=repositories)
 
 </div>
 
